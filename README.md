@@ -14,3 +14,19 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Hasnaat Rasool 👋
+
+Aspiring penetration tester | Learning in public
+
+## Currently
+- Learning: Linux, networking, Python (Phase 1 of my 40-week plan)
+- Practicing: OverTheWire Bandit, TryHackMe
+- Goal: junior pentester / AppSec role via bug bounty + portfolio
+
+## Links
+- Blog: [add later]
+- LinkedIn: [add later]
+- TryHackMe: [add later]
+
+## Roadmap
+Following a 40-week plan, documented in public.
